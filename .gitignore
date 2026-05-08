@@ -1,0 +1,10 @@
+step-cloud-438711-key.json
+crash.log 
+*_override.tf
+*_override.tf.json
+*.tfstate
+*.tfstate.*
+.vscode/
+.idea/
+*.json
+.terraform/
