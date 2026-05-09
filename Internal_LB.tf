@@ -12,7 +12,6 @@ resource "google_compute_forwarding_rule" "ilb" {
 
 resource "google_compute_region_backend_service" "ilb_backend" {
   name                  = "ilb-backend-service"
-  health_checks         = [google_compute_health_check.ilb_check.id]
   region                = "us-east1"
   protocol              = "TCP"
 }

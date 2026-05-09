@@ -17,6 +17,13 @@ resource "google_compute_subnetwork" "project_internal_subnet" {
   log_config {
     aggregation_interval = "INTERVAL_30_SEC"
     flow_sampling        = 0.05
-    metadata             = "MINIMAL"
+    metadata             = "CUSTOM_METADATA"
   }
+}
+
+
+resource "google_compute_instance_group" "unmanaged-group" {
+  name        = "unmanaged-internal-test"
+  description = "Terraform test instance group for internal web vm"
+  zone        = "us-central1-b"
 }
