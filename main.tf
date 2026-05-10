@@ -10,7 +10,6 @@ terraform {
 }
 
 provider "google" {
-  project     = "Step-Cloud-438711"
+  project     = "step-cloud-438711"
   region      = "us-central1"
-  zone        = "us-central1-b"
 }

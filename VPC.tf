@@ -1,9 +1,12 @@
 # VPC NETWORK
 # -------------------------------
 resource "google_compute_network" "project_internal" {
-  name                    = "prod-internal-vpc"
+  name                    = "project-1vpc"
   auto_create_subnetworks = false
+
 }
+
+
 
 # -------------------------------
 # SUBNET
@@ -11,7 +14,7 @@ resource "google_compute_subnetwork" "project_internal_subnet" {
   name                  = "proj-us-central1-internal"
   ip_cidr_range         = "10.8.1.0/29"
   region                = "us-central1"
-  network               = google_compute_network.project_internal.id
+  network               = google_compute_network.project_internal.self_link
   private_ip_google_access = true
 
   log_config {
